@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css">
+  <title>Image Downloader</title>
+</head>
+<body>
+  <div class="container">
+    <div class="image-container">
+      <div class="img-content">
+        <!-- <div class="cancel-icon">
+          <i class="fa-solid fa-xmark"></i>
+        </div> -->
+        <!-- <div class="prev-img">
+          <img src="" alt="">
+        </div> -->
+        <div class="img-icon">
+          <i class="fa-regular fa-image"></i>
+        </div>
+        <div class="text">Paste the image url below, <br> to see the preview or download</div>
+      </div>
+    </div>
+
+    <form action="PhpIndex.php" method="POST" class="input-data">
+      <input type="text" name="url" id="field" placeholder="paste the image url here...">
+      <input type="submit" name="btnDownload" value="Download" id="button">
+    </form>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
